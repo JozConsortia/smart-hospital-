@@ -1,0 +1,259 @@
+/* ===== Base Styles ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #e9f0f5 url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.05"><path fill="%233498db" d="M50 20 L60 40 L80 40 L65 55 L70 75 L50 65 L30 75 L35 55 L20 40 L40 40 Z"/><circle cx="50" cy="20" r="5" fill="%233498db"/><circle cx="50" cy="80" r="5" fill="%233498db"/></svg>') repeat;
+    min-height: 100vh;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.98);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 40, 80, 0.2);
+    padding: 25px 30px;
+    backdrop-filter: blur(2px);
+}
+
+/* ===== Navigation Bar ===== */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #2c7a9c;
+    border-radius: 50px;
+    padding: 12px 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 15px;
+    border-radius: 30px;
+    transition: all 0.3s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+.navbar a i {
+    font-size: 1.1em;
+}
+.navbar a:hover {
+    background: #4aa3c2;
+    transform: translateY(-2px);
+}
+.navbar a.active {
+    background: #0b4f6c;
+}
+
+/* ===== Headings ===== */
+h1, h2, h3 {
+    color: #0b4f6c;
+    margin-bottom: 20px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+h1 {
+    font-size: 2.2em;
+    border-bottom: 3px solid #4aa3c2;
+    padding-bottom: 10px;
+}
+h2 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #9fc8db;
+    padding-bottom: 8px;
+}
+
+/* ===== Buttons ===== */
+.btn, .btn-primary, .btn-secondary, .btn-danger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 0.95em;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.btn-primary {
+    background: #4aa3c2;
+    color: white;
+}
+.btn-primary:hover {
+    background: #2c7a9c;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,80,120,0.3);
+}
+.btn-secondary {
+    background: #9fc8db;
+    color: #0b4f6c;
+}
+.btn-secondary:hover {
+    background: #7fb5cc;
+}
+.btn-danger {
+    background: #c0392b;
+    color: white;
+}
+.btn-danger:hover {
+    background: #a93226;
+}
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 0.85em;
+}
+
+/* ===== Tables ===== */
+.table-responsive {
+    overflow-x: auto;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+table th {
+    background: #2c7a9c;
+    color: white;
+    font-weight: 600;
+    padding: 14px 10px;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    letter-spacing: 0.5px;
+}
+table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #e0eef5;
+}
+table tr:last-child td {
+    border-bottom: none;
+}
+table tr:hover {
+    background-color: #f0f9ff;
+}
+
+/* ===== Action Links ===== */
+.action-link {
+    color: #2c7a9c;
+    margin: 0 5px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+}
+.action-link:hover {
+    color: #0b4f6c;
+    text-decoration: underline;
+}
+.action-link.delete {
+    color: #c0392b;
+}
+.action-link.delete:hover {
+    color: #a93226;
+}
+
+/* ===== Forms ===== */
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    font-weight: 600;
+    color: #0b4f6c;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.form-control {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px 15px;
+    border: 2px solid #cde2ec;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border 0.3s;
+    background: white;
+}
+.form-control:focus {
+    border-color: #4aa3c2;
+    outline: none;
+}
+select.form-control {
+    height: auto;
+    cursor: pointer;
+}
+textarea.form-control {
+    min-height: 100px;
+    resize: vertical;
+}
+.form-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* ===== Cards (for home page) ===== */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,40,80,0.1);
+    transition: all 0.3s;
+    text-decoration: none;
+    color: #0b4f6c;
+    border: 1px solid #e0eef5;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,80,120,0.2);
+    border-color: #4aa3c2;
+}
+.card i {
+    font-size: 3em;
+    color: #4aa3c2;
+    margin-bottom: 15px;
+}
+.card h3 {
+    margin: 0;
+    font-size: 1.4em;
+}
+
+/* ===== Utility Classes ===== */
+.text-center { text-align: center; }
+.mt-4 { margin-top: 20px; }
+.mb-4 { margin-bottom: 20px; }
+.ml-2 { margin-left: 10px; }
+.lead {
+    font-size: 1.2em;
+    color: #2c7a9c;
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/service/MedicationService.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/controller/MedicationServlet.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/model/Medication.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/web/index.jsp</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/controller/PrescriptionServlet.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/dao/DepartmentDAO.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/util/DatabaseUtil.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/web/css/style.css</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/dao/DoctorDAO.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/controller/PatientServlet.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/web/WEB-INF/views/departmentList.jsp</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/model/Department.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/controller/DepartmentServlet.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/dao/MedicationDAO.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/model/Doctor.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/controller/AppointmentServlet.java</file>
+            <file>file:/C:/Users/perce/OneDrive/Documentos/NetBeansProjects/SHTMS/src/java/shtms/controller/DoctorServlet.java</file>
+        </group>
+    </open-files>
+</project-private>

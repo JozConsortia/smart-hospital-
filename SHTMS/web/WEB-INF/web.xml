@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="6.0"
+         xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd">
+
+   <display-name>Smart Hospital &amp; Telemedicine Management System (SHTMS)</display-name>
+
+    <!-- ========== Welcome Page ========== -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+    <!-- ========== Servlet Declarations ========== -->
+
+    <!-- Department Servlet -->
+    <servlet>
+        <servlet-name>DepartmentServlet</servlet-name>
+        <servlet-class>shtms.controller.DepartmentServlet</servlet-class>
+    </servlet>
+
+    <!-- Doctor Servlet -->
+    <servlet>
+        <servlet-name>DoctorServlet</servlet-name>
+        <servlet-class>shtms.controller.DoctorServlet</servlet-class>
+    </servlet>
+
+    <!-- Patient Servlet -->
+    <servlet>
+        <servlet-name>PatientServlet</servlet-name>
+        <servlet-class>shtms.controller.PatientServlet</servlet-class>
+    </servlet>
+
+    <!-- Appointment Servlet -->
+    <servlet>
+        <servlet-name>AppointmentServlet</servlet-name>
+        <servlet-class>shtms.controller.AppointmentServlet</servlet-class>
+    </servlet>
+
+    <!-- Prescription Servlet -->
+    <servlet>
+        <servlet-name>PrescriptionServlet</servlet-name>
+        <servlet-class>shtms.controller.PrescriptionServlet</servlet-class>
+    </servlet>
+
+    <!-- Medication Servlet -->
+    <servlet>
+        <servlet-name>MedicationServlet</servlet-name>
+        <servlet-class>shtms.controller.MedicationServlet</servlet-class>
+    </servlet>
+
+    <!-- ========== Servlet Mappings ========== -->
+
+    <!-- Department: handles /department/* -->
+    <servlet-mapping>
+        <servlet-name>DepartmentServlet</servlet-name>
+        <url-pattern>/department/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Doctor: handles /doctor/* -->
+    <servlet-mapping>
+        <servlet-name>DoctorServlet</servlet-name>
+        <url-pattern>/doctor/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Patient: handles /patient/* -->
+    <servlet-mapping>
+        <servlet-name>PatientServlet</servlet-name>
+        <url-pattern>/patient/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Appointment: handles /appointment/* -->
+    <servlet-mapping>
+        <servlet-name>AppointmentServlet</servlet-name>
+        <url-pattern>/appointment/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Prescription: handles /prescription/* -->
+    <servlet-mapping>
+        <servlet-name>PrescriptionServlet</servlet-name>
+        <url-pattern>/prescription/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Medication: handles /medication/* -->
+    <servlet-mapping>
+        <servlet-name>MedicationServlet</servlet-name>
+        <url-pattern>/medication/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- ========== Error Pages (Optional) ========== -->
+    <error-page>
+        <error-code>404</error-code>
+        <location>/WEB-INF/views/error.jsp</location>
+    </error-page>
+    <error-page>
+        <exception-type>java.lang.Exception</exception-type>
+        <location>/WEB-INF/views/error.jsp</location>
+    </error-page>
+<resource-ref>
+    <description>Oracle DataSource</description>
+    <res-ref-name>jdbc/shtms</res-ref-name>
+    <res-type>javax.sql.DataSource</res-type>
+    <res-auth>Container</res-auth>
+</resource-ref>
+</web-app>
